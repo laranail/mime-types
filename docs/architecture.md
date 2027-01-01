@@ -1,0 +1,28 @@
+# Architecture
+
+One generated data file, one generated enum, and a registry that reads the file.
+
+## Where the data comes from
+
+| Source | Licence | Gives |
+|---|---|---|
+| Apache httpd `mime.types` | Public domain | Types and extensions |
+| `symfony/mime` | MIT | Types and extensions |
+| `league/mime-type-detection` | MIT | Extensions |
+| `guzzlehttp/psr7` | MIT | Extensions |
+
+`tools/build-data.php` also reads [mime-db](https://github.com/jshttp/mime-db)'s `db.json` and the IANA registry CSVs when you pass them; the committed data does not include them yet. The sources are needed only to build: applications install none of them for this.
+
+Each entry records which sources named it. Rebuilding only adds, so a released case never disappears.
+
+## Which type an extension means
+
+A short list in `MimeTypeRegistry` settles the common ones. Otherwise a name without `x-` wins, then the type more sources agree on.
+
+## Why an enum and a data file
+
+The enum gives names that tools can complete and check. The data file holds what varies per type, so the enum stays a list of cases.
+
+---
+
+[← Docs index](../README.md#documentation)

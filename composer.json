@@ -1,0 +1,59 @@
+{
+    "name": "laranail/mime-types",
+    "description": "Every known MIME type as a PHP enum, with lookups by extension and group, and an optional token-protected JSON API.",
+    "keywords": ["laravel", "mime", "mime types", "media types", "file extensions", "enum"],
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://opensource.simtabi.com/products/laranail/mime-types",
+    "support": {
+        "issues": "https://github.com/laranail/mime-types/issues",
+        "source": "https://github.com/laranail/mime-types",
+        "docs": "https://opensource.simtabi.com/documentation/laranail/mime-types/"
+    },
+    "authors": [
+        { "name": "Simtabi LLC", "email": "opensource@simtabi.com", "homepage": "https://opensource.simtabi.com", "role": "Organization" },
+        { "name": "Imani Manyara", "email": "opensource@simtabi.com", "role": "Maintainer" }
+    ],
+    "require": {
+        "php": "^8.4.1 || ^8.5",
+        "illuminate/console": "^13.0",
+        "illuminate/contracts": "^13.0",
+        "illuminate/http": "^13.0",
+        "illuminate/routing": "^13.0",
+        "illuminate/support": "^13.0",
+        "laranail/console": "^0.1",
+        "laranail/enumerator": "^0.1",
+        "laranail/package-tools": "^0.1.10"
+    },
+    "require-dev": {
+        "guzzlehttp/psr7": "^2.7",
+        "laravel/pint": "^1.32",
+        "league/mime-type-detection": "^1.16",
+        "orchestra/testbench": "^11.0",
+        "phpunit/phpunit": "^13.0",
+        "symfony/mime": "^7.4 || ^8.0"
+    },
+    "repositories": [
+        { "type": "vcs", "url": "https://github.com/laranail/package-tools" },
+        { "type": "vcs", "url": "https://github.com/laranail/console" },
+        { "type": "vcs", "url": "https://github.com/laranail/enumerator" },
+        { "type": "composer", "url": "https://repo.packagist.org", "exclude": ["laranail/*"] },
+        { "packagist.org": false }
+    ],
+    "autoload": { "psr-4": { "Simtabi\\Laranail\\MimeTypes\\": "src/" } },
+    "autoload-dev": { "psr-4": { "Simtabi\\Laranail\\MimeTypes\\Tests\\": "tests/" } },
+    "scripts": {
+        "test": "vendor/bin/phpunit",
+        "build-data": "@php tools/build-data.php",
+        "pint": "vendor/bin/pint --config vendor/laranail/package-tools/pint.json --test",
+        "pint-fix": "vendor/bin/pint --config vendor/laranail/package-tools/pint.json",
+        "lint": ["@pint"]
+    },
+    "extra": {
+        "laravel": { "providers": ["Simtabi\\Laranail\\MimeTypes\\Providers\\MimeTypesServiceProvider"] },
+        "branch-alias": { "dev-main": "0.1.x-dev" }
+    },
+    "prefer-stable": true,
+    "minimum-stability": "stable",
+    "config": { "sort-packages": true, "optimize-autoloader": true }
+}

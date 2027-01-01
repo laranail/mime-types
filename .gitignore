@@ -1,0 +1,12 @@
+/vendor/
+/build/
+
+# A library tracks no lock file.
+composer.lock
+
+.phpunit.result.cache
+.phpunit.cache/
+coverage/
+.DS_Store
+.idea/
+.vscode/
