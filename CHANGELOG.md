@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- PHP 8.5 or newer is required. Applications on PHP 8.4 keep resolving 0.1.1.
+
 ## [0.1.1] - 2027-01-01
 
 ### Added

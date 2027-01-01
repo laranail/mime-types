@@ -2,7 +2,7 @@
 
 > Every known MIME type as a PHP enum, with lookups by extension and group, and an optional token-protected JSON API.
 
-PHP `^8.4.1 || ^8.5` on Laravel `^13.0`. Not published to Packagist, so there is no registry badge.
+PHP `^8.5` on Laravel `^13.0`. Not published to Packagist, so there is no registry badge.
 
 ## Install
 
