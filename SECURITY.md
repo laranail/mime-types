@@ -4,8 +4,9 @@ Where this file is silent, the [laranail security policy](https://github.com/lar
 
 ## Reporting a vulnerability
 
-Report vulnerabilities privately to **security@simtabi.com**. Please do not
-open a public issue for a security problem.
+Report privately through GitHub: the **Report a vulnerability** button on the repository's
+[Security tab](https://github.com/laranail/mime-types/security/advisories/new). Without a GitHub
+account, email **security@simtabi.com**. Please do not open a public issue for a security problem.
 
 Include the affected version, what an attacker can do with it, and the smallest
 reproduction you have. You will get an acknowledgement within a few working
