@@ -10,8 +10,10 @@ One generated data file, one generated enum, and a registry that reads the file.
 | `symfony/mime` | MIT | Types and extensions |
 | `league/mime-type-detection` | MIT | Extensions |
 | `guzzlehttp/psr7` | MIT | Extensions |
+| [mime-db](https://github.com/jshttp/mime-db) 1.54.0 | MIT | Types and extensions |
+| [IANA media types registry](https://www.iana.org/assignments/media-types/media-types.xhtml) | Published by IANA | Registered types |
 
-`tools/build-data.php` also reads [mime-db](https://github.com/jshttp/mime-db)'s `db.json` and the IANA registry CSVs when you pass them; the committed data does not include them yet. The sources are needed only to build: applications install none of them for this.
+mime-db's `db.json` and the IANA CSVs are passed to `tools/build-data.php` with `--mime-db` and `--iana`; they are not kept in the repository. The sources are needed only to build: applications install none of them for this. mime-db is copyright its contributors and used under the MIT licence.
 
 Each entry records which sources named it. Rebuilding only adds, so a released case never disappears.
 
