@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.1] - 2027-01-01
+
+### Added
+
+- 1662 more types, from mime-db 1.54.0 and the IANA media types registry: 3542 in all. No released
+  case is renamed, and every extension means what it did in 0.1.0.
+
 ## [0.1.0] - 2027-01-01
 
 ### Added
